@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SMS Opt-In | Claira Beauty - Hair Color &amp; Hair Extension Specialist</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#141014">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Claira Beauty">
+<meta property="og:title" content="SMS Opt-In | Claira Beauty - Hair Color &amp; Hair Extension Specialist">
+<meta property="og:description" content="Sign up to receive appointment-related text messages and consultation replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist in SoHo, NYC. Reply STOP to opt out or HELP for assistance.">
+<meta property="og:url" content="https://bohrzz.github.io/claira-beauty/sms-opt-in.html">
+<meta property="og:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claira Beauty — Color, Extensions, Artistry: gold moon and laurel logo in a fine gold frame">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg">
+<meta name="description" content="Sign up to receive appointment-related text messages and consultation replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist in SoHo, NYC. Reply STOP to opt out or HELP for assistance.">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Gwendolyn";font-weight:700;font-display:swap;src:url(fonts/gwendolyn-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:300;font-display:swap;src:url(fonts/inter-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+/* her design, from clairabeauty.com: her colors, type, spacing and shapes.
+   Our touches only: "Claira" in Gwendolyn script, fine gold mirror lines around her buttons, banner and photo, twinkling stars, and the moons, vines and eye around her photo. */
+:root{color-scheme:dark;--alabaster:#141014;--sand:#1d171c;--espresso:#f2ebe0;--taupe:#b4a9a3;--bronze:#cfaf72;--bronze-dark:#e2c892;--hairline:#332931;--night:#0e0b0e;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--script:"Gwendolyn","Cormorant Garamond",Georgia,serif;
+--star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 2 2'%3E%3Cpath d='M0,-1 C.1,-.14 .14,-.1 1,0 C.14,.1 .1,.14 0,1 C-.1,.14 -.14,.1 -1,0 C-.14,-.1 -.1,-.14 0,-1Z' fill='%23e2c892'/%3E%3C/svg%3E")}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background-color:var(--alabaster);background-image:radial-gradient(ellipse 70% 45% at 20% 0%,rgba(114,72,98,.22),transparent 65%),radial-gradient(ellipse 50% 40% at 85% 15%,rgba(207,175,114,.08),transparent 60%);background-repeat:no-repeat;color:var(--espresso);font:400 16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{flex:1}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--espresso)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:72rem;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.kick{font:500 12px/16px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
+.sec{padding:64px 0}
+@media(min-width:768px){.sec{padding:96px 0}}
+.head{display:flex;flex-direction:column;justify-content:space-between;gap:24px;margin-bottom:48px}
+@media(min-width:768px){.head{flex-direction:row;align-items:flex-end}}
+.head h2{font-size:36px;line-height:40px}
+@media(min-width:640px){.head h2,.h2{font-size:48px;line-height:1}}
+.h2{font-size:36px;line-height:40px}
+.head .lede{max-width:24rem;font-size:14px;line-height:1.625;color:var(--taupe)}
+:focus-visible{outline:2px solid var(--bronze-dark);outline-offset:3px}
+
+/* her button: ivory pill, dark text, light gold on hover. Ours: two fine gold lines around it, like a royal mirror, and a twinkling star at each end */
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:999px;background:var(--espresso);color:var(--alabaster);font:500 14px/20px var(--sans);letter-spacing:.025em;white-space:nowrap;transition:background-color .2s,color .2s}
+.btn:hover{background:var(--bronze-dark)}
+.btn .ar{width:16px;height:16px}
+.btn::before,.btn::after{content:"";position:absolute;border-radius:999px;pointer-events:none;transition:inset .45s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.btn::before{inset:-5px;border:1px solid rgba(207,175,114,.75)}
+.btn::after{inset:-9px;border:1px solid rgba(207,175,114,.32)}
+.btn:hover::before,.btn:focus-visible::before{inset:-6px;border-color:var(--bronze-dark)}
+.btn:hover::after,.btn:focus-visible::after{inset:-11px;border-color:rgba(226,200,146,.55)}
+.btn .st{position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;background:var(--star) center/contain no-repeat;pointer-events:none;animation:twk 5s var(--d,0s) ease-in-out infinite}
+.btn .st.l{left:-15px}.btn .st.r{right:-15px}
+.spk{position:relative}
+.spk .st{position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:var(--star) center/contain no-repeat;pointer-events:none;animation:twk 5s var(--d,0s) ease-in-out infinite}
+.spk .st.l{left:-14px}.spk .st.r{right:-14px;animation-delay:calc(var(--d,0s) + 2.5s)}
+.txt.spk .st.l{left:-6px}.txt.spk .st.r{right:-6px}
+.menu-btn .st{top:9px;right:6px;left:auto;width:8px;height:8px;margin:0}
+/* the title sparkles too: a glint at the top of the C and one after BEAUTY */
+.logo .cl,.logo .bt{position:relative}
+.logo .st{position:absolute;background:var(--star) center/contain no-repeat;pointer-events:none;-webkit-text-stroke:0;animation:twk 5s var(--d,0s) ease-in-out infinite}
+.logo .st.a{width:9px;height:9px;left:-5px;top:-3px;--d:1.2s}
+.logo .st.b{width:10px;height:10px;right:-15px;top:50%;margin-top:-6px;--d:3.4s}
+/* a burst of stars where a menu item is tapped */
+.burst{position:fixed;left:0;top:0;width:0;height:0;pointer-events:none;z-index:60}
+.burst i{position:absolute;left:0;top:0;width:var(--s,10px);height:var(--s,10px);margin:calc(var(--s,10px)/-2) 0 0 calc(var(--s,10px)/-2);background:var(--star) center/contain no-repeat;opacity:0;animation:pop .75s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes pop{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1) rotate(60deg)}}
+@keyframes twk{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+
+/* header, as hers; "Claira" in Gwendolyn script with BEAUTY in her Cormorant Garamond, as chosen from the title sheet */
+header{position:sticky;top:0;z-index:40;background:rgba(20,16,20,.95);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border-bottom:1px solid var(--hairline)}
+header .wrap{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:inline-flex;align-items:baseline;gap:8px;font:400 24px/32px var(--serif);color:var(--espresso);white-space:nowrap}
+.logo .moon{width:13px;height:13px;color:var(--bronze);flex:none;position:relative;top:2.3px}
+.logo>span{display:inline-flex;align-items:baseline}
+.logo .cl{font:700 34px/1 var(--script);letter-spacing:0;-webkit-text-stroke:.0128em currentColor;paint-order:stroke fill}
+/* BEAUTY in small capitals, each gap set by eye so the letters look evenly spaced */
+.logo .bt{font:600 13.4px/1 var(--serif);letter-spacing:0;text-transform:uppercase;margin-left:.7876em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.logo .bt>span:nth-child(1){margin-right:.1141em}.logo .bt>span:nth-child(2){margin-right:.1092em}.logo .bt>span:nth-child(3){margin-right:.0402em}.logo .bt>span:nth-child(4){margin-right:.099em}.logo .bt>span:nth-child(5){margin-right:.1225em}
+.nav{display:none;align-items:center;gap:28px;font-size:14px;line-height:20px;color:var(--taupe)}
+.nav a{white-space:nowrap;transition:color .2s}.nav a:hover{color:var(--espresso)}
+.menu-btn{background:none;border:0;color:var(--espresso);padding:8px;cursor:pointer;min-width:44px;min-height:44px;display:inline-grid;place-items:center}
+.menu-btn svg{width:20px;height:20px}
+.drawer{border-top:1px solid var(--hairline);padding:16px 24px;font-size:14px;color:var(--taupe)}
+.drawer a{display:block;padding:4px 0;margin-bottom:8px}.drawer a:hover{color:var(--espresso)}
+@media(min-width:768px){.nav{display:flex}.menu-btn{display:none}.drawer{display:none}}
+
+/* hero, as hers */
+.hero{padding:48px 0 64px}
+@media(min-width:768px){.hero{padding:64px 0 96px}}
+.hero .copy{max-width:48rem}
+.hero .kick{margin-bottom:16px}
+.hero h1{font-size:48px;line-height:1.05;margin-bottom:24px}
+@media(min-width:640px){.hero h1{font-size:60px}}
+@media(min-width:768px){.hero h1{font-size:72px}}
+.hero .intro{max-width:36rem;margin-bottom:32px;font-size:16px;line-height:1.625;font-weight:300;color:var(--taupe)}
+@media(min-width:640px){.hero .intro{font-size:18px}}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:20px 18px}
+@media(min-width:520px){.ctas .btn+.txt{margin-left:14px}}
+.txt{display:inline-flex;align-items:center;padding:8px;font-size:14px;line-height:20px;color:var(--espresso);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--hairline);transition:text-decoration-color .2s}
+.txt:hover{text-decoration-color:var(--espresso)}
+.note{margin-top:12px;font-size:12px;line-height:16px;color:var(--taupe)}
+/* her banner frame (rounded, hairline, sand) with our fine mirror lines and corner stars */
+.banner{position:relative;margin-top:40px;border-radius:16px;border:1px solid var(--hairline);background:#151015}
+@media(min-width:768px){.banner{margin-top:56px}}
+.banner .in{aspect-ratio:16/9;display:grid;place-items:center;border-radius:16px;overflow:hidden}
+.banner .in img{width:54%;height:auto}
+.banner::before,.banner::after{content:"";position:absolute;pointer-events:none}
+.banner::before{inset:-7px;border:1px solid rgba(207,175,114,.6);border-radius:22px}
+.banner::after{inset:-12px;border:1px solid rgba(207,175,114,.25);border-radius:27px}
+.banner .st{position:absolute;width:16px;height:16px;background:var(--star) center/contain no-repeat;animation:twk 5s ease-in-out infinite}
+.banner .st:nth-of-type(1){top:-8px;left:-8px}.banner .st:nth-of-type(2){top:-8px;right:-8px;animation-delay:1.2s}.banner .st:nth-of-type(3){bottom:-8px;left:-8px;animation-delay:2.4s}.banner .st:nth-of-type(4){bottom:-8px;right:-8px;animation-delay:3.6s}
+
+/* services, as hers */
+.svc{background:rgba(29,23,28,.6);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+.svc-grid{display:grid;grid-template-columns:1fr;column-gap:48px;row-gap:8px}
+@media(min-width:768px){.svc-grid{grid-template-columns:1fr 1fr}}
+a.item{color:inherit}
+.item{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:24px 0;border-bottom:1px solid var(--hairline)}
+.item h3{font-size:24px;line-height:32px}
+.item p{margin-top:4px;font-size:14px;line-height:1.625;color:var(--taupe)}
+.item h3{transition:color .2s}.item:hover h3,.item:focus-visible h3{color:var(--bronze-dark)}
+.item .gg{display:inline-flex;align-items:center;gap:6px;transition:color .2s}.item:hover .gg{color:var(--bronze-dark)}.item .gg svg{width:12px;height:12px}
+.item .gg{flex:none;margin-right:14px;padding-top:6px;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze)}
+.svc-foot{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.svc-foot p{font-size:14px;line-height:20px;color:var(--taupe)}
+.svc-foot .btn{padding:12px 28px}
+
+/* muses, exactly as hers, no motion */
+.muses{border-bottom:1px solid var(--hairline)}
+.grid{display:grid;grid-template-columns:1fr;gap:24px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.grid figure{position:relative;margin:0;overflow:hidden;border-radius:16px;border:1px solid var(--hairline);background:var(--sand);aspect-ratio:3/4}
+.grid img{width:100%;height:100%;object-fit:cover;object-position:top}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 16px;background:linear-gradient(to top,rgba(14,11,14,.9),rgba(14,11,14,.45),transparent)}
+.grid figcaption .c{font-size:12px;line-height:16px;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze)}
+.grid figcaption .n{font:400 20px/28px var(--serif);color:var(--espresso)}
+.ig{margin-top:32px;text-align:center}
+.ig a{display:inline-flex;align-items:center;gap:8px;font-size:12px;line-height:16px;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);transition:color .2s}
+.ig a:hover{color:var(--espresso)}.ig svg{width:14px;height:14px}
+
+/* about, as hers, with the enchanted arch from the video around her photo: moon phases, gold lines, stars, vines and the eye */
+.about-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+@media(min-width:1024px){.about-grid{grid-template-columns:6fr 6fr;gap:64px}}
+.arch{position:relative;width:min(100%,460px);margin:96px auto 112px;container-type:inline-size}
+.arch .pic{position:relative;z-index:1;aspect-ratio:3/4;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 80px rgba(207,175,114,.1)}
+.arch .pic img{width:100%;height:100%;object-fit:cover}
+.frame{position:absolute;left:-14.444cqw;top:-18.889cqw;width:128.889cqw;height:170cqw;pointer-events:none;overflow:visible;z-index:2}
+.frame .tw{animation:twk2 5s ease-in-out infinite}
+@keyframes twk2{0%,100%{opacity:1}50%{opacity:.25}}
+@media(max-width:1023px){.arch{width:min(84%,400px);margin:80px auto 96px}}
+.about .h2{margin-bottom:20px}
+.about .body{font-size:16px;line-height:1.625;color:var(--taupe);margin-bottom:16px}
+.about .body.last{margin-bottom:32px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:24px;border-top:1px solid var(--hairline);margin:0}
+@media(min-width:640px){.facts{grid-template-columns:repeat(3,1fr)}}
+.facts .wide{grid-column:span 2}
+@media(min-width:640px){.facts .wide{grid-column:auto}}
+.facts dt{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze);margin-bottom:4px}
+.facts dd{margin:0;font-size:14px;line-height:20px;font-weight:500;color:var(--espresso)}
+
+/* contact, as hers */
+.contact{background:rgba(29,23,28,.6);border-top:1px solid var(--hairline)}
+.contact-grid{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:1024px){.contact-grid{grid-template-columns:5fr 7fr;gap:48px}}
+.contact .h2{margin-bottom:20px}
+.contact .intro{font-size:14px;line-height:1.625;color:var(--taupe);margin-bottom:32px}
+.contact .intro strong{color:var(--espresso);font-weight:500}
+.card{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;display:grid;gap:24px}
+@media(min-width:640px){.card{padding:32px}}
+.info{display:grid;grid-template-columns:1fr;gap:24px}
+@media(min-width:640px){.info{grid-template-columns:1fr 1fr}}
+.info .lb{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
+.info .v{font-size:16px;line-height:24px;font-weight:500;color:var(--espresso);overflow-wrap:anywhere}
+.info .s{font-size:14px;line-height:1.625;color:var(--espresso)}
+.info .links{display:flex;flex-wrap:wrap;gap:10px 36px;padding:0 14px;margin-top:8px;font-size:12px;line-height:16px;color:var(--taupe)}
+.info .links a{text-decoration:underline;text-underline-offset:4px;transition:color .2s}.info .links a:hover{color:var(--espresso)}
+.sms{background:rgba(29,23,28,.7);border-radius:12px;border:1px solid var(--hairline);padding:16px;font-size:12px;line-height:1.625;color:var(--taupe)}
+@media(min-width:640px){.sms{padding:20px}}
+.sms .t{color:var(--espresso);font-weight:500;margin-bottom:4px}
+.sms strong{color:var(--espresso);font-weight:600}
+.sms a{color:var(--espresso);font-weight:500;text-decoration:underline;text-underline-offset:2px;margin-left:4px}.sms a:hover{color:var(--bronze-dark)}
+
+/* footer, as hers */
+footer{background:var(--night);color:var(--taupe);padding:40px 0;border-top:1px solid var(--hairline)}
+footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:24px;font-size:12px;line-height:16px}
+@media(min-width:640px){footer .wrap{flex-direction:row;align-items:center}}
+.fname{font:400 20px/28px var(--serif);letter-spacing:.025em;color:var(--espresso)}
+.fsub{margin-top:4px;color:rgba(180,169,163,.8)}
+.flinks{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.flinks a{transition:color .2s}.flinks a:hover{color:var(--espresso)}
+.flinks a.bk{color:var(--bronze);text-decoration:underline;text-underline-offset:4px;font-weight:500}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.pv{max-width:56rem;margin:0 auto;width:100%;padding:48px max(24px,env(safe-area-inset-left,0px)) 80px}
+@media(min-width:768px){.pv{padding-top:80px;padding-bottom:80px}}
+.back{display:inline-flex;align-items:center;gap:8px;margin-bottom:32px;font-size:14px;color:var(--taupe);transition:color .2s}.back:hover{color:var(--espresso)}.back svg{width:16px;height:16px}
+.doc{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;font-size:14px;line-height:1.625;color:var(--taupe);display:grid;gap:32px}
+@media(min-width:640px){.doc{padding:40px;font-size:16px}}
+@media(min-width:768px){.doc{padding:48px}}
+.doc .top{padding-bottom:24px;border-bottom:1px solid var(--hairline)}
+.doc .top .kick{margin-bottom:8px}
+.doc h1{font-size:36px;line-height:40px}
+@media(min-width:640px){.doc h1{font-size:48px;line-height:1}}
+.doc .date{margin-top:12px;font-size:12px;line-height:16px}
+.doc h2{font:400 24px/32px var(--serif);margin-bottom:8px}
+.doc ul{list-style:disc;padding-left:20px;margin:0;display:grid;gap:4px}
+.doc strong{color:var(--espresso);font-weight:500}
+.doc p+p,.doc p+ul{margin-top:8px}
+.doc .hl{padding:12px 16px;border-radius:12px;border:1px solid var(--hairline);background:rgba(29,23,28,.7);color:var(--espresso)}
+/* SMS opt-in page: her form, in her tokens */
+.optin .lead{margin-top:12px;font-size:16px;line-height:1.625;color:var(--taupe)}
+.optin .lead strong,.chk strong,.done strong{color:var(--espresso);font-weight:500}
+.optin form{display:grid;gap:20px}
+.fld label{display:block;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
+.fld .req{color:var(--bronze)}
+.fld input{display:block;width:100%;border-radius:12px;background:var(--sand);border:1px solid var(--hairline);padding:12px 16px;font:400 16px/24px var(--sans);color:var(--espresso);transition:border-color .2s,box-shadow .2s}
+.fld input::placeholder{color:rgba(180,169,163,.55)}
+.fld input:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px rgba(207,175,114,.18)}
+.chk{display:flex;align-items:flex-start;gap:12px;background:rgba(29,23,28,.7);border-radius:12px;border:1px solid var(--hairline);padding:16px;cursor:pointer;font-size:12px;line-height:1.625;color:var(--taupe)}
+.chk input{flex:none;width:16px;height:16px;margin-top:2px;accent-color:#cfaf72;cursor:pointer}
+.chk a,.done a{color:var(--bronze);text-decoration:underline;text-underline-offset:2px}.chk a:hover,.done a:hover{color:var(--espresso)}
+.err{font-size:12px;line-height:16px;color:var(--bronze)}
+.btn.wide{display:flex;width:calc(100% - 20px);margin:6px auto 0;justify-content:center}
+.fine{font-size:12px;line-height:16px;text-align:center;color:rgba(180,169,163,.8)}
+.done{text-align:center;padding:16px 0 8px;outline:none}
+.done .sym{color:var(--bronze);font-size:24px;line-height:1}
+.done h2{font:400 32px/1.1 var(--serif);color:var(--espresso);margin:12px 0 12px}
+.done p{font-size:14px;line-height:1.625;color:var(--taupe)}
+.done p+p{margin-top:8px}
+.optin [hidden]{display:none!important}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html#home" aria-label="Claira Beauty, home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira<i class="st a" aria-hidden="true"></i></span><span class="bt"><span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span><i class="st b" aria-hidden="true"></i></span></span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+    <div class="hd-right"><button class="menu-btn spk" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="st" aria-hidden="true"></i></button></div>
+  </div>
+  <div class="drawer" id="drawer" hidden><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a href="privacy.html">Privacy Policy</a></div>
+</header>
+<main class="pv">
+    <a class="back spk" href="index.html#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to Home<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a>
+    <article class="doc optin">
+      <div class="top"><p class="kick">&#10022; Direct Communications</p>
+      <h1>SMS Opt-In</h1>
+      <p class="lead">Sign up below to receive appointment-related text messages and consultation replies from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>.</p></div>
+      <form id="optinForm" novalidate>
+        <div class="fld"><label for="optin-name">Full Name</label><input id="optin-name" name="name" type="text" autocomplete="name" placeholder="Your name"></div>
+        <div class="fld"><label for="optin-phone">Mobile Phone Number <span class="req" aria-hidden="true">*</span></label><input id="optin-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="(555) 123-4567"></div>
+        <div class="fld"><label for="optin-email">Email (Optional)</label><input id="optin-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+        <label class="chk"><input id="optin-consent" name="consent" type="checkbox"><span>By checking this box and submitting your phone number, you agree to receive conversational and appointment-related SMS text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong> at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> at any time to opt out or <strong>HELP</strong> for assistance. Consent is not a condition of purchase. View our <a href="privacy.html">Privacy Policy</a> and <a href="privacy.html#sms">SMS Terms</a>.</span></label>
+        <label class="chk"><input id="optin-decline" name="decline" type="checkbox"><span>I do not wish to receive text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>.</span></label>
+        <p id="optin-error" class="err" role="alert" hidden></p>
+        <button class="btn wide" id="optinSubmit" type="submit"><span id="optinLabel">Opt In to Text Messages</span><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></button>
+        <p class="fine">No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</p>
+      </form>
+      <div id="optin-success" class="done" hidden tabindex="-1">
+        <p class="sym" aria-hidden="true">&#10022;</p>
+        <h2>You&rsquo;re Opted In</h2>
+        <p>Thank you! Your SMS preference has been noted. You can also text or call <strong>(617) 934-2206</strong> directly, or book anytime on <a href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">GlossGenius</a>.</p>
+        <p>Reply <strong>STOP</strong> anytime to unsubscribe or <strong>HELP</strong> for assistance.</p>
+      </div>
+      <div id="optin-declined" class="done" hidden tabindex="-1">
+        <p class="sym" aria-hidden="true">&#10022;</p>
+        <h2>Preference Saved</h2>
+        <p>Thank you! Your SMS preference has been noted. You will not receive text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>. You can still call <strong>(617) 934-2206</strong> directly, or book anytime on <a href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">GlossGenius</a>.</p>
+      </div>
+    </article>
+</main>
+<footer>
+  <div class="wrap">
+    <div><p class="fname">Claira Beauty - Hair Color &amp; Hair Extension Specialist</p><p class="fsub">&#10022; Hair Color &amp; Hair Extension Specialist &middot; SoHo, New York, NY</p></div>
+    <nav class="flinks" aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="sms-opt-in.html">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
+  </div>
+</footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+document.querySelectorAll('.btn,.spk').forEach((b, i) => b.style.setProperty('--d', ((i * 1.3) % 5).toFixed(1) + 's'));
+/* mobile menu, and a burst of stars wherever something is tapped */
+const btn = $('menuBtn'), drawer = $('drawer');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function burst(x, y) {
+  if (calm) return;
+  const g = document.createElement('div'); g.className = 'burst'; g.style.transform = `translate(${x}px,${y}px)`;
+  for (let i = 0; i < 8; i++) {
+    const s = document.createElement('i'), a = (i / 8) * Math.PI * 2 + Math.random() * .5, d = 22 + Math.random() * 18;
+    s.style.setProperty('--x', (Math.cos(a) * d).toFixed(1) + 'px'); s.style.setProperty('--y', (Math.sin(a) * d).toFixed(1) + 'px');
+    s.style.setProperty('--s', (7 + Math.random() * 6).toFixed(1) + 'px'); s.style.animationDelay = (Math.random() * .08).toFixed(2) + 's';
+    g.appendChild(s);
+  }
+  document.body.appendChild(g); setTimeout(() => g.remove(), 900);
+}
+function closeMenu() { drawer.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+btn.addEventListener('click', () => { drawer.hidden = !drawer.hidden; btn.setAttribute('aria-expanded', String(!drawer.hidden)); });
+/* every tap on a link or button sparkles; links to another page wait a moment so the stars are seen */
+document.addEventListener('click', e => {
+  const el = e.target.closest('a, button'); if (!el) return;
+  const r = el.getBoundingClientRect();
+  const x = e.clientX || r.left + Math.min(r.width, 120) / 2, y = e.clientY || r.top + r.height / 2;
+  burst(x, y);
+  if (el.tagName !== 'A' || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || el.target === '_blank') return;
+  const inMenu = !!el.closest('.drawer'), url = new URL(el.href, location.href);
+  if (url.protocol !== location.protocol) return;
+  if (url.pathname === location.pathname && url.hash) { if (inMenu) setTimeout(closeMenu, 260); return; }
+  if (calm) return;
+  e.preventDefault(); setTimeout(() => { if (inMenu) closeMenu(); location.href = el.href; }, 360);
+});
+/* her opt-in form: checks the number and consent, then shows her confirmation (nothing is sent) */
+const form = $('optinForm'), err = $('optin-error'), ok = $('optin-success'), no = $('optin-declined');
+const consent = $('optin-consent'), decline = $('optin-decline'), label = $('optinLabel');
+consent.addEventListener('change', () => { if (consent.checked) decline.checked = false; label.textContent = 'Opt In to Text Messages'; });
+decline.addEventListener('change', () => { if (decline.checked) consent.checked = false; label.textContent = decline.checked ? 'Save My Preference' : 'Opt In to Text Messages'; });
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const phone = $('optin-phone').value.trim();
+  const show = m => { err.textContent = m; err.hidden = false; };
+  if (!phone || phone.replace(/\D/g, '').length < 10) return show('Please enter a valid 10-digit mobile phone number.');
+  if (!consent.checked && !decline.checked) return show('Please check the SMS consent box to opt in.');
+  err.hidden = true; form.hidden = true;
+  const done = decline.checked ? no : ok; done.hidden = false; done.focus();
+  const r = done.querySelector('.sym').getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2);
+});
+}
+</script>
+</body>
+</html>

@@ -5,6 +5,20 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy | Claira Beauty - Hair Color &amp; Hair Extension Specialist</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#141014">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Claira Beauty">
+<meta property="og:title" content="Privacy Policy | Claira Beauty - Hair Color &amp; Hair Extension Specialist">
+<meta property="og:description" content="How Claira Beauty - Hair Color &amp; Hair Extension Specialist collects, uses, and protects personal information, including SMS and text messaging privacy.">
+<meta property="og:url" content="https://bohrzz.github.io/claira-beauty/privacy.html">
+<meta property="og:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claira Beauty — Color, Extensions, Artistry: gold moon and laurel logo in a fine gold frame">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg">
 <meta name="description" content="How Claira Beauty - Hair Color &amp; Hair Extension Specialist collects, uses, and protects personal information, including SMS and text messaging privacy.">
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2")}
@@ -255,14 +269,14 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <footer>
   <div class="wrap">
     <div><p class="fname">Claira Beauty - Hair Color &amp; Hair Extension Specialist</p><p class="fsub">&#10022; Hair Color &amp; Hair Extension Specialist &middot; SoHo, New York, NY</p></div>
-    <nav class="flinks" aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
+    <nav class="flinks" aria-label="Footer"><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="sms-opt-in.html">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
   </div>
 </footer>
 <script>
 {
 const $ = id => document.getElementById(id);
 document.querySelectorAll('.btn,.spk').forEach((b, i) => b.style.setProperty('--d', ((i * 1.3) % 5).toFixed(1) + 's'));
-/* mobile menu; a burst of stars where any menu item is tapped */
+/* mobile menu, and a burst of stars wherever something is tapped */
 const btn = $('menuBtn'), drawer = $('drawer');
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function burst(x, y) {
@@ -278,15 +292,19 @@ function burst(x, y) {
 }
 function closeMenu() { drawer.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
 btn.addEventListener('click', () => { drawer.hidden = !drawer.hidden; btn.setAttribute('aria-expanded', String(!drawer.hidden)); });
-document.querySelectorAll('.drawer a, .nav a').forEach(a => a.addEventListener('click', e => {
-  const r = a.getBoundingClientRect();
+/* every tap on a link or button sparkles; links to another page wait a moment so the stars are seen */
+document.addEventListener('click', e => {
+  const el = e.target.closest('a, button'); if (!el) return;
+  const r = el.getBoundingClientRect();
   const x = e.clientX || r.left + Math.min(r.width, 120) / 2, y = e.clientY || r.top + r.height / 2;
   burst(x, y);
-  const url = new URL(a.href, location.href), samePage = url.pathname === location.pathname && url.hash;
-  if (samePage) { setTimeout(closeMenu, 260); return; }
+  if (el.tagName !== 'A' || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || el.target === '_blank') return;
+  const inMenu = !!el.closest('.drawer'), url = new URL(el.href, location.href);
+  if (url.protocol !== location.protocol) return;
+  if (url.pathname === location.pathname && url.hash) { if (inMenu) setTimeout(closeMenu, 260); return; }
   if (calm) return;
-  e.preventDefault(); setTimeout(() => { closeMenu(); location.href = a.href; }, 360);
-}));
+  e.preventDefault(); setTimeout(() => { if (inMenu) closeMenu(); location.href = el.href; }, 360);
+});
 }
 </script>
 </body>
