@@ -10,14 +10,15 @@
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:"UnifrakturMaguntia";font-weight:400;font-display:swap;src:url(fonts/unifrakturmaguntia-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Gwendolyn";font-weight:700;font-display:swap;src:url(fonts/gwendolyn-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-weight:300;font-display:swap;src:url(fonts/inter-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
 /* her design, from clairabeauty.com: her colors, type, spacing and shapes.
-   Our touches only: "Claira" in blackletter, fine gold mirror lines around her buttons, banner and photo, twinkling stars, and the moons, vines and eye around her photo. */
+   Our touches only: "Claira" in Gwendolyn script, fine gold mirror lines around her buttons, banner and photo, twinkling stars, and the moons, vines and eye around her photo. */
 :root{color-scheme:dark;--alabaster:#141014;--sand:#1d171c;--espresso:#f2ebe0;--taupe:#b4a9a3;--bronze:#cfaf72;--bronze-dark:#e2c892;--hairline:#332931;--night:#0e0b0e;
---serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--black:"UnifrakturMaguntia","Cormorant Garamond",Georgia,serif;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;--script:"Gwendolyn","Cormorant Garamond",Georgia,serif;
 --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 2 2'%3E%3Cpath d='M0,-1 C.1,-.14 .14,-.1 1,0 C.14,.1 .1,.14 0,1 C-.1,.14 -.14,.1 -1,0 C-.14,-.1 -.1,-.14 0,-1Z' fill='%23e2c892'/%3E%3C/svg%3E")}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,17 +52,23 @@ img{display:block;max-width:100%}
 .btn:hover::after,.btn:focus-visible::after{inset:-11px;border-color:rgba(226,200,146,.55)}
 .btn .st{position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;background:var(--star) center/contain no-repeat;pointer-events:none;animation:twk 5s var(--d,0s) ease-in-out infinite}
 .btn .st.l{left:-15px}.btn .st.r{right:-15px}
+.spk{position:relative}
+.spk .st{position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:var(--star) center/contain no-repeat;pointer-events:none;animation:twk 5s var(--d,0s) ease-in-out infinite}
+.spk .st.l{left:-14px}.spk .st.r{right:-14px;animation-delay:calc(var(--d,0s) + 2.5s)}
+.txt.spk .st.l{left:-6px}.txt.spk .st.r{right:-6px}
+.menu-btn .st{top:9px;right:6px;left:auto;width:8px;height:8px;margin:0}
 @keyframes twk{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
 
-/* header, as hers; only "Claira" in blackletter */
+/* header, as hers; "Claira" in Gwendolyn script with BEAUTY in her Cormorant Garamond, as chosen from the title sheet */
 header{position:sticky;top:0;z-index:40;background:rgba(20,16,20,.95);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border-bottom:1px solid var(--hairline)}
 header .wrap{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:inline-flex;align-items:center;gap:8px;font:400 24px/32px var(--serif);letter-spacing:.025em;color:var(--espresso);white-space:nowrap}
-.logo .moon{width:16px;height:16px;color:var(--bronze);flex:none}
-.logo>span{display:inline-flex;align-items:baseline;gap:.42em}
-.logo .cl{font-family:var(--black);font-weight:400;letter-spacing:0;font-size:1.08em}
-/* as in the first version: BEAUTY in small, spaced capitals beside the blackletter */
-.logo .bt{font:500 .64em/1 var(--serif);letter-spacing:.24em;text-transform:uppercase}
+.logo{display:inline-flex;align-items:baseline;gap:8px;font:400 24px/32px var(--serif);color:var(--espresso);white-space:nowrap}
+.logo .moon{width:13px;height:13px;color:var(--bronze);flex:none;position:relative;top:2.3px}
+.logo>span{display:inline-flex;align-items:baseline}
+.logo .cl{font:700 34px/1 var(--script);letter-spacing:0;-webkit-text-stroke:.0128em currentColor;paint-order:stroke fill}
+/* BEAUTY in small capitals, each gap set by eye so the letters look evenly spaced */
+.logo .bt{font:600 13.4px/1 var(--serif);letter-spacing:0;text-transform:uppercase;margin-left:.7876em;-webkit-text-stroke:.012em currentColor;paint-order:stroke fill}
+.logo .bt>span:nth-child(1){margin-right:.1141em}.logo .bt>span:nth-child(2){margin-right:.1092em}.logo .bt>span:nth-child(3){margin-right:.0402em}.logo .bt>span:nth-child(4){margin-right:.099em}.logo .bt>span:nth-child(5){margin-right:.1225em}
 .nav{display:none;align-items:center;gap:28px;font-size:14px;line-height:20px;color:var(--taupe)}
 .nav a{white-space:nowrap;transition:color .2s}.nav a:hover{color:var(--espresso)}
 .menu-btn{background:none;border:0;color:var(--espresso);padding:8px;cursor:pointer;min-width:44px;min-height:44px;display:inline-grid;place-items:center}
@@ -81,6 +88,7 @@ header .wrap{height:64px;display:flex;align-items:center;justify-content:space-b
 .hero .intro{max-width:36rem;margin-bottom:32px;font-size:16px;line-height:1.625;font-weight:300;color:var(--taupe)}
 @media(min-width:640px){.hero .intro{font-size:18px}}
 .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:20px 18px}
+@media(min-width:520px){.ctas .btn+.txt{margin-left:14px}}
 .txt{display:inline-flex;align-items:center;padding:8px;font-size:14px;line-height:20px;color:var(--espresso);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--hairline);transition:text-decoration-color .2s}
 .txt:hover{text-decoration-color:var(--espresso)}
 .note{margin-top:12px;font-size:12px;line-height:16px;color:var(--taupe)}
@@ -99,10 +107,13 @@ header .wrap{height:64px;display:flex;align-items:center;justify-content:space-b
 .svc{background:rgba(29,23,28,.6);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
 .svc-grid{display:grid;grid-template-columns:1fr;column-gap:48px;row-gap:8px}
 @media(min-width:768px){.svc-grid{grid-template-columns:1fr 1fr}}
+a.item{color:inherit}
 .item{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:24px 0;border-bottom:1px solid var(--hairline)}
 .item h3{font-size:24px;line-height:32px}
 .item p{margin-top:4px;font-size:14px;line-height:1.625;color:var(--taupe)}
-.item span{flex:none;padding-top:6px;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze)}
+.item h3{transition:color .2s}.item:hover h3,.item:focus-visible h3{color:var(--bronze-dark)}
+.item .gg{display:inline-flex;align-items:center;gap:6px;transition:color .2s}.item:hover .gg{color:var(--bronze-dark)}.item .gg svg{width:12px;height:12px}
+.item .gg{flex:none;margin-right:14px;padding-top:6px;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze)}
 .svc-foot{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .svc-foot p{font-size:14px;line-height:20px;color:var(--taupe)}
 .svc-foot .btn{padding:12px 28px}
@@ -155,7 +166,7 @@ header .wrap{height:64px;display:flex;align-items:center;justify-content:space-b
 .info .lb{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
 .info .v{font-size:16px;line-height:24px;font-weight:500;color:var(--espresso);overflow-wrap:anywhere}
 .info .s{font-size:14px;line-height:1.625;color:var(--espresso)}
-.info .links{display:flex;gap:16px;margin-top:8px;font-size:12px;line-height:16px;color:var(--taupe)}
+.info .links{display:flex;flex-wrap:wrap;gap:10px 36px;padding:0 14px;margin-top:8px;font-size:12px;line-height:16px;color:var(--taupe)}
 .info .links a{text-decoration:underline;text-underline-offset:4px;transition:color .2s}.info .links a:hover{color:var(--espresso)}
 .sms{background:rgba(29,23,28,.7);border-radius:12px;border:1px solid var(--hairline);padding:16px;font-size:12px;line-height:1.625;color:var(--taupe)}
 @media(min-width:640px){.sms{padding:20px}}
@@ -179,9 +190,9 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <body>
 <header>
   <div class="wrap">
-    <a class="logo" href="#home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira</span><span class="bt">Beauty</span></span></a>
+    <a class="logo" href="#home" aria-label="Claira Beauty, home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira</span><span class="bt"><span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span></span></span></a>
     <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
-    <div class="hd-right"><button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
+    <div class="hd-right"><button class="menu-btn spk" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="st" aria-hidden="true"></i></button></div>
   </div>
   <div class="drawer" id="drawer" hidden><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a></div>
 </header>
@@ -193,7 +204,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
       <p class="kick">&#10022; Claira Beauty &middot; Hair Color &amp; Hair Extension Specialist &middot; SoHo, NYC &#10022;</p>
       <h1>Hair Alchemy in the Heart of SoHo.</h1>
       <p class="intro">One-on-one custom hair color, vivid color, global blonding, and seamless hair extensions tailored to your hair goals. Now blooming at House of Reagan.</p>
-      <div class="ctas"><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="txt" href="#contact">Text or Call for Inquiries</a></div>
+      <div class="ctas"><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="txt spk" href="#contact">Text or Call for Inquiries<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></div>
       <p class="note">Booking opens directly in GlossGenius &mdash; view live availability and reserve your appointment in seconds.</p>
     </div>
     <div class="banner"><div class="in"><img src="img/logo.webp" alt="Claira Beauty — Color, Extensions, Artistry celestial botanical logo banner" width="1165" height="530"></div><i class="st" aria-hidden="true"></i><i class="st" aria-hidden="true"></i><i class="st" aria-hidden="true"></i><i class="st" aria-hidden="true"></i></div>
@@ -203,7 +214,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <section class="svc sec" id="services">
   <div class="wrap">
     <div class="head"><div><p class="kick">&#10022; Service Menu</p><h2>Signature Services</h2></div><p class="lede">Every appointment includes a tailored consultation, soothing wash, and customized finish. Live pricing and open times are listed on GlossGenius.</p></div>
-    <div class="svc-grid"><div class="item"><div><h3>Custom Color</h3><p>Lived-in balayage, highlights, expensive brunettes, and custom redheads tailored to your needs and hair goals for seamless, effortless grow-out.</p></div><span>GlossGenius</span></div><div class="item"><div><h3>Vivid Color</h3><p>Vibrant, custom-blended unnatural shades formulated for bold expression, rich saturation, and dimensional shine.</p></div><span>GlossGenius</span></div><div class="item"><div><h3>Global Blonding</h3><p>Also known as a bleach and tone, this full transformation lifts your hair to an even, luminous blonde from root to tip.</p></div><span>GlossGenius</span></div><div class="item"><div><h3>Hair Extensions &amp; Blending</h3><p>Custom-matched Wefts, K-tips, I-tips, and Tape-ins for natural length, volume, and seamless color blending tailored to your hair.</p></div><span>GlossGenius</span></div></div>
+    <div class="svc-grid"><a class="item" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer" aria-label="Book Custom Color on GlossGenius"><div><h3>Custom Color</h3><p>Lived-in balayage, highlights, expensive brunettes, and custom redheads tailored to your needs and hair goals for seamless, effortless grow-out.</p></div><span class="gg spk">GlossGenius<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st r" aria-hidden="true"></i></span></a><a class="item" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer" aria-label="Book Vivid Color on GlossGenius"><div><h3>Vivid Color</h3><p>Vibrant, custom-blended unnatural shades formulated for bold expression, rich saturation, and dimensional shine.</p></div><span class="gg spk">GlossGenius<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st r" aria-hidden="true"></i></span></a><a class="item" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer" aria-label="Book Global Blonding on GlossGenius"><div><h3>Global Blonding</h3><p>Also known as a bleach and tone, this full transformation lifts your hair to an even, luminous blonde from root to tip.</p></div><span class="gg spk">GlossGenius<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st r" aria-hidden="true"></i></span></a><a class="item" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer" aria-label="Book Hair Extensions &amp; Blending on GlossGenius"><div><h3>Hair Extensions &amp; Blending</h3><p>Custom-matched Wefts, K-tips, I-tips, and Tape-ins for natural length, volume, and seamless color blending tailored to your hair.</p></div><span class="gg spk">GlossGenius<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st r" aria-hidden="true"></i></span></a></div>
     <div class="svc-foot"><p>Not sure what to book? Text or call first for a quick consultation.</p><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></div>
   </div>
 </section>
@@ -212,7 +223,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
   <div class="wrap">
     <div class="head"><div><p class="kick">&#10022; Portfolio</p><h2>Muses</h2></div><p class="lede">A curated look at recent custom color, vivid transformations, and global blonding from the chair at House of Reagan.</p></div>
     <div class="grid"><figure><img src="img/g1.webp" alt="Dimensional copper redhead waves by Claira Beauty in SoHo NYC" width="720" height="960"><figcaption><p class="c">Custom Color</p><p class="n">Copper Dimension</p></figcaption></figure><figure><img src="img/g2.webp" alt="Coral pink vivid color textured waves by Claira Beauty in SoHo NYC" width="720" height="960"><figcaption><p class="c">Vivid Color</p><p class="n">Coral Pink</p></figcaption></figure><figure><img src="img/g3.webp" alt="Glossy dimensional expensive brunette waves by Claira Beauty in SoHo NYC" width="720" height="960"><figcaption><p class="c">Custom Color</p><p class="n">Expensive Brunette</p></figcaption></figure><figure><img src="img/g4.webp" alt="Lived-in warm golden blonde balayage with soft fringe by Claira Beauty in SoHo NYC" width="720" height="960" loading="lazy"><figcaption><p class="c">Custom Color</p><p class="n">Lived-In Blonde</p></figcaption></figure><figure><img src="img/g5.webp" alt="Dimensional creamy cool blonde highlights by Claira Beauty in SoHo NYC" width="720" height="960" loading="lazy"><figcaption><p class="c">Custom Color</p><p class="n">Dimensional Blonde</p></figcaption></figure><figure><img src="img/g6.webp" alt="Bright luminous platinum global blonding bleach and tone by Claira Beauty in SoHo NYC" width="720" height="960" loading="lazy"><figcaption><p class="c">Global Blonding</p><p class="n">Bleach &amp; Tone</p></figcaption></figure></div>
-    <p class="ig"><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">See more on Instagram @_claiira<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="ig"><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">See more on Instagram @_claiira<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </div>
 </section>
 
@@ -239,8 +250,8 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
     </div>
     <div class="card">
       <div class="info">
-        <div><p class="lb">Business Phone (Call or Text)</p><p class="v">(617) 934-2206</p><p class="links"><a href="tel:+16179342206">Call Studio</a><a href="sms:+16179342206">Send Text</a></p></div>
-        <div><p class="lb">Email</p><p class="v">clairabraunbeauty@gmail.com</p><p class="links"><a href="mailto:clairabraunbeauty@gmail.com">Email Studio</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">@_claiira</a></p></div>
+        <div><p class="lb">Business Phone (Call or Text)</p><p class="v">(617) 934-2206</p><p class="links"><a class="spk" href="tel:+16179342206">Call Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="spk" href="sms:+16179342206">Send Text<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
+        <div><p class="lb">Email</p><p class="v">clairabraunbeauty@gmail.com</p><p class="links"><a class="spk" href="mailto:clairabraunbeauty@gmail.com">Email Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">@_claiira<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
         <div><p class="lb">Location</p><p class="s">House of Reagan, 456 Broadway, 4th Floor<br>New York, NY 10013</p></div>
         <div><p class="lb">Hours</p><p class="s">Wed &ndash; Fri: 11:00 AM &ndash; 8:00 PM<br>Sat: 9:00 AM &ndash; 6:00 PM</p></div>
       </div>
@@ -253,14 +264,14 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <footer>
   <div class="wrap">
     <div><p class="fname">Claira Beauty - Hair Color &amp; Hair Extension Specialist</p><p class="fsub">&#10022; Hair Color &amp; Hair Extension Specialist &middot; SoHo, New York, NY</p></div>
-    <nav class="flinks" aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="privacy.html">Privacy Policy</a><a class="bk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here</a></nav>
+    <nav class="flinks" aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
   </div>
 </footer>
 <script>
 {
 const $ = id => document.getElementById(id);
 /* the button stars take turns twinkling */
-document.querySelectorAll('.btn').forEach((b, i) => b.style.setProperty('--d', ((i * 1.3) % 5).toFixed(1) + 's'));
+document.querySelectorAll('.btn,.spk').forEach((b, i) => b.style.setProperty('--d', ((i * 1.3) % 5).toFixed(1) + 's'));
 /* mobile menu */
 const btn = $('menuBtn'), drawer = $('drawer');
 btn.addEventListener('click', () => { drawer.hidden = !drawer.hidden; btn.setAttribute('aria-expanded', String(!drawer.hidden)); });
