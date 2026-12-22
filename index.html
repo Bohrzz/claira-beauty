@@ -190,14 +190,9 @@ a.item{color:inherit}
 .contact-grid{display:grid;grid-template-columns:1fr;gap:40px}
 @media(min-width:1024px){.contact-grid{grid-template-columns:5fr 7fr;gap:48px}}
 .contact .h2{margin-bottom:20px}
-/* bottom section flow: Find Me, then her SMS opt-in form, then the rest of the contact info.
-   On wide screens Find Me and the contact card share the left column and the form runs down the right. */
-.contact-grid.flow{row-gap:56px}
-@media(min-width:1024px){
- .contact-grid.flow{grid-template-areas:"find optin" "info optin";align-items:start;row-gap:40px}
- .c-find{grid-area:find}.c-optin{grid-area:optin}.c-info{grid-area:info}
- .c-info .info{grid-template-columns:1fr}
-}
+/* her SMS opt-in form, beneath Find Me and the contact info */
+.optin-row{margin-top:72px}
+@media(min-width:1024px){.optin-row{margin-top:96px}}
 .contact .intro{font-size:14px;line-height:1.625;color:var(--taupe);margin-bottom:32px}
 .contact .intro strong{color:var(--espresso);font-weight:500}
 .card{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;display:grid;gap:24px}
@@ -303,18 +298,30 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 </section>
 
 <section class="contact sec" id="contact">
-  <div class="wrap contact-grid flow">
-    <div class="c-find">
+  <div class="wrap contact-grid">
+    <div>
       <p class="kick">&#10022; Visit &amp; Connect</p>
       <h2 class="h2">Find Me at House of Reagan</h2>
       <p class="intro">Ready to book? Click <strong>Book Here</strong> to jump straight to GlossGenius. For quick pre-booking questions, new-client consultations, or directions, reach out directly by text or call.</p>
       <div class="ctas"><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="txt spk" href="#sms-opt-in">Text Opt-In Form<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></div>
     </div>
-    <div class="c-optin" id="sms-opt-in">
+    <div class="card">
+      <div class="info">
+        <div><p class="lb">Email</p><p class="v">clairabraunbeauty@gmail.com</p><p class="links"><a class="spk" href="mailto:clairabraunbeauty@gmail.com">Email Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
+        <div><p class="lb">Instagram</p><p class="v">@_claiira</p><p class="links"><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Follow on Instagram<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
+        <div><p class="lb">Location</p><p class="s">House of Reagan, 456 Broadway, 4th Floor<br>New York, NY 10013</p></div>
+        <div><p class="lb">Hours</p><p class="s">Wed &ndash; Fri: 11:00 AM &ndash; 8:00 PM<br>Sat: 9:00 AM &ndash; 6:00 PM</p></div>
+      </div>
+      <div class="sms"><p class="t">Direct Contact &amp; SMS Messaging Notice</p><p>By calling or texting this business number, you agree to receive appointment-related calls and SMS replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for assistance. We never sell or share your phone number or SMS consent with third parties for marketing. <a href="#sms-opt-in">Text Opt-In Form</a> &middot; <a href="privacy.html">Privacy Policy</a>.</p></div>
+    </div>
+  </div>
+  <div class="wrap contact-grid optin-row" id="sms-opt-in">
+    <div>
       <p class="kick">&#10022; Direct Communications</p>
       <h2 class="h2">SMS Opt-In</h2>
       <p class="intro">Sign up below to receive appointment-related text messages and consultation replies from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>.</p>
-      <div class="card optin">
+    </div>
+    <div class="card optin">
       <form id="optinForm" novalidate>
         <div class="fld"><label for="optin-name">Full Name</label><input id="optin-name" name="name" type="text" autocomplete="name" placeholder="Your name"></div>
         <div class="fld"><label for="optin-phone">Mobile Phone Number <span class="req" aria-hidden="true">*</span></label><input id="optin-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="(555) 123-4567"></div>
@@ -338,16 +345,6 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
       </div>
 
       </div>
-    </div>
-    <div class="card c-info">
-      <div class="info">
-        <div><p class="lb">Email</p><p class="v">clairabraunbeauty@gmail.com</p><p class="links"><a class="spk" href="mailto:clairabraunbeauty@gmail.com">Email Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
-        <div><p class="lb">Instagram</p><p class="v">@_claiira</p><p class="links"><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Follow on Instagram<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
-        <div><p class="lb">Location</p><p class="s">House of Reagan, 456 Broadway, 4th Floor<br>New York, NY 10013</p></div>
-        <div><p class="lb">Hours</p><p class="s">Wed &ndash; Fri: 11:00 AM &ndash; 8:00 PM<br>Sat: 9:00 AM &ndash; 6:00 PM</p></div>
-      </div>
-      <div class="sms"><p class="t">Direct Contact &amp; SMS Messaging Notice</p><p>By calling or texting this business number, you agree to receive appointment-related calls and SMS replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for assistance. We never sell or share your phone number or SMS consent with third parties for marketing. <a href="#sms-opt-in">Text Opt-In Form</a> &middot; <a href="privacy.html">Privacy Policy</a>.</p></div>
-    </div>
   </div>
 </section>
 </main>
