@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg">
 <meta name="description" content="Claira Beauty is a Hair Color &amp; Hair Extension Specialist in SoHo, New York City specializing in custom color (lived-in balayage, highlights, brunettes, redheads), vivid color, global blonding, and seamless extensions (wefts, K-tips, I-tips, and tape-ins). Book directly on GlossGenius.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HairSalon", "name": "Claira Beauty - Hair Color & Hair Extension Specialist", "url": "https://clairabeauty.com/", "description": "Hair Color & Hair Extension Specialist in SoHo, New York City: custom color, vivid color, global blonding, and seamless hair extensions.", "telephone": "+1-617-934-2206", "email": "clairabraunbeauty@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "456 Broadway, 4th Floor", "addressLocality": "New York", "addressRegion": "NY", "postalCode": "10013", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Friday"], "opens": "11:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00"}], "sameAs": ["https://instagram.com/_claiira", "https://clairabeauty.glossgenius.com"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom Color"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vivid Color"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Global Blonding"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hair Extensions & Blending"}}]}</script>
-<script>/* her old links keep working: clairabeauty.com/#sms-opt-in and /#privacy-policy */if(location.hash==='#sms-opt-in')location.replace('sms-opt-in.html');else if(location.hash==='#privacy-policy')location.replace('privacy.html');</script>
+<script>/* her old link keeps working: clairabeauty.com/#privacy-policy (and #sms-opt-in now lands on the form below Contact) */if(location.hash==='#privacy-policy')location.replace('privacy.html');</script>
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
@@ -180,6 +180,9 @@ a.item{color:inherit}
 .contact-grid{display:grid;grid-template-columns:1fr;gap:40px}
 @media(min-width:1024px){.contact-grid{grid-template-columns:5fr 7fr;gap:48px}}
 .contact .h2{margin-bottom:20px}
+/* her SMS opt-in form, in the bottom section beneath Find Me */
+.optin-row{margin-top:72px}
+@media(min-width:1024px){.optin-row{margin-top:96px}}
 .contact .intro{font-size:14px;line-height:1.625;color:var(--taupe);margin-bottom:32px}
 .contact .intro strong{color:var(--espresso);font-weight:500}
 .card{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;display:grid;gap:24px}
@@ -207,6 +210,27 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 .flinks a{transition:color .2s}.flinks a:hover{color:var(--espresso)}
 .flinks a.bk{color:var(--bronze);text-decoration:underline;text-underline-offset:4px;font-weight:500}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* SMS opt-in page: her form, in her tokens */
+.optin .lead{margin-top:12px;font-size:16px;line-height:1.625;color:var(--taupe)}
+.optin .lead strong,.chk strong,.done strong{color:var(--espresso);font-weight:500}
+.optin form{display:grid;gap:20px}
+.fld label{display:block;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
+.fld .req{color:var(--bronze)}
+.fld input{display:block;width:100%;border-radius:12px;background:var(--sand);border:1px solid var(--hairline);padding:12px 16px;font:400 16px/24px var(--sans);color:var(--espresso);transition:border-color .2s,box-shadow .2s}
+.fld input::placeholder{color:rgba(180,169,163,.55)}
+.fld input:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px rgba(207,175,114,.18)}
+.chk{display:flex;align-items:flex-start;gap:12px;background:rgba(29,23,28,.7);border-radius:12px;border:1px solid var(--hairline);padding:16px;cursor:pointer;font-size:12px;line-height:1.625;color:var(--taupe)}
+.chk input{flex:none;width:16px;height:16px;margin-top:2px;accent-color:#cfaf72;cursor:pointer}
+.chk a,.done a{color:var(--bronze);text-decoration:underline;text-underline-offset:2px}.chk a:hover,.done a:hover{color:var(--espresso)}
+.err{font-size:12px;line-height:16px;color:var(--bronze)}
+.btn.wide{display:flex;width:calc(100% - 20px);margin:6px auto 0;justify-content:center}
+.fine{font-size:12px;line-height:16px;text-align:center;color:rgba(180,169,163,.8)}
+.done{text-align:center;padding:16px 0 8px;outline:none}
+.done .sym{color:var(--bronze);font-size:24px;line-height:1}
+.done h2{font:400 32px/1.1 var(--serif);color:var(--espresso);margin:12px 0 12px}
+.done p{font-size:14px;line-height:1.625;color:var(--taupe)}
+.done p+p{margin-top:8px}
+.optin [hidden]{display:none!important}
 
 </style>
 </head>
@@ -214,10 +238,10 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <header>
   <div class="wrap">
     <a class="logo" href="#home" aria-label="Claira Beauty, home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira<i class="st a" aria-hidden="true"></i></span><span class="bt"><span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span><i class="st b" aria-hidden="true"></i></span></span></a>
-    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="sms-opt-in.html">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a></nav>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#sms-opt-in">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a></nav>
     <div class="hd-right"><button class="menu-btn spk" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="st" aria-hidden="true"></i></button></div>
   </div>
-  <div class="drawer" id="drawer" hidden><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="sms-opt-in.html">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a></div>
+  <div class="drawer" id="drawer" hidden><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#sms-opt-in">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a></div>
 </header>
 
 <main>
@@ -269,7 +293,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
       <p class="kick">&#10022; Visit &amp; Connect</p>
       <h2 class="h2">Find Me at House of Reagan</h2>
       <p class="intro">Ready to book? Click <strong>Book Here</strong> to jump straight to GlossGenius. For quick pre-booking questions, new-client consultations, or directions, reach out directly by text or call.</p>
-      <div class="ctas"><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="txt spk" href="sms-opt-in.html">Text Opt-In Form<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></div>
+      <div class="ctas"><a class="btn" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 7L7 17M17 7H8M17 7v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="txt spk" href="#sms-opt-in">Text Opt-In Form<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></div>
     </div>
     <div class="card">
       <div class="info">
@@ -278,7 +302,38 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
         <div><p class="lb">Location</p><p class="s">House of Reagan, 456 Broadway, 4th Floor<br>New York, NY 10013</p></div>
         <div><p class="lb">Hours</p><p class="s">Wed &ndash; Fri: 11:00 AM &ndash; 8:00 PM<br>Sat: 9:00 AM &ndash; 6:00 PM</p></div>
       </div>
-      <div class="sms"><p class="t">Direct Contact &amp; SMS Messaging Notice</p><p>By calling or texting this business number, you agree to receive appointment-related calls and SMS replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for assistance. We never sell or share your phone number or SMS consent with third parties for marketing. <a href="sms-opt-in.html">Text Opt-In Form</a> &middot; <a href="privacy.html">Privacy Policy</a>.</p></div>
+      <div class="sms"><p class="t">Direct Contact &amp; SMS Messaging Notice</p><p>By calling or texting this business number, you agree to receive appointment-related calls and SMS replies from Claira Beauty - Hair Color &amp; Hair Extension Specialist. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for assistance. We never sell or share your phone number or SMS consent with third parties for marketing. <a href="#sms-opt-in">Text Opt-In Form</a> &middot; <a href="privacy.html">Privacy Policy</a>.</p></div>
+    </div>
+  </div>
+  <div class="wrap contact-grid optin-row" id="sms-opt-in">
+    <div>
+      <p class="kick">&#10022; Direct Communications</p>
+      <h2 class="h2">SMS Opt-In</h2>
+      <p class="intro">Sign up below to receive appointment-related text messages and consultation replies from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>.</p>
+    </div>
+    <div class="card optin">
+      <form id="optinForm" novalidate>
+        <div class="fld"><label for="optin-name">Full Name</label><input id="optin-name" name="name" type="text" autocomplete="name" placeholder="Your name"></div>
+        <div class="fld"><label for="optin-phone">Mobile Phone Number <span class="req" aria-hidden="true">*</span></label><input id="optin-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="(555) 123-4567"></div>
+        <div class="fld"><label for="optin-email">Email (Optional)</label><input id="optin-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+        <label class="chk"><input id="optin-consent" name="consent" type="checkbox"><span>By checking this box and submitting your phone number, you agree to receive conversational and appointment-related SMS text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong> at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> at any time to opt out or <strong>HELP</strong> for assistance. Consent is not a condition of purchase. View our <a href="privacy.html">Privacy Policy</a> and <a href="privacy.html#sms">SMS Terms</a>.</span></label>
+        <label class="chk"><input id="optin-decline" name="decline" type="checkbox"><span>I do not wish to receive text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>.</span></label>
+        <p id="optin-error" class="err" role="alert" hidden></p>
+        <button class="btn wide" id="optinSubmit" type="submit"><span id="optinLabel">Opt In to Text Messages</span><i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></button>
+        <p class="fine">No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</p>
+      </form>
+      <div id="optin-success" class="done" hidden tabindex="-1">
+        <p class="sym" aria-hidden="true">&#10022;</p>
+        <h2>You&rsquo;re Opted In</h2>
+        <p>Thank you! Your SMS preference has been noted. You can also text or call <strong>(617) 934-2206</strong> directly, or book anytime on <a href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">GlossGenius</a>.</p>
+        <p>Reply <strong>STOP</strong> anytime to unsubscribe or <strong>HELP</strong> for assistance.</p>
+      </div>
+      <div id="optin-declined" class="done" hidden tabindex="-1">
+        <p class="sym" aria-hidden="true">&#10022;</p>
+        <h2>Preference Saved</h2>
+        <p>Thank you! Your SMS preference has been noted. You will not receive text messages from <strong>Claira Beauty - Hair Color &amp; Hair Extension Specialist</strong>. You can still call <strong>(617) 934-2206</strong> directly, or book anytime on <a href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">GlossGenius</a>.</p>
+      </div>
+
     </div>
   </div>
 </section>
@@ -287,7 +342,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <footer>
   <div class="wrap">
     <div><p class="fname">Claira Beauty - Hair Color &amp; Hair Extension Specialist</p><p class="fsub">&#10022; Hair Color &amp; Hair Extension Specialist &middot; SoHo, New York, NY</p></div>
-    <nav class="flinks" aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="sms-opt-in.html">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
+    <nav class="flinks" aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Muses</a><a href="#contact">Contact</a><a href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#sms-opt-in">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a><a class="bk spk" href="https://clairabeauty.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Here<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></nav>
   </div>
 </footer>
 <script>
@@ -323,6 +378,21 @@ document.addEventListener('click', e => {
   if (url.pathname === location.pathname && url.hash) { if (inMenu) setTimeout(closeMenu, 260); return; }
   if (calm) return;
   e.preventDefault(); setTimeout(() => { if (inMenu) closeMenu(); location.href = el.href; }, 360);
+});
+/* her opt-in form: checks the number and consent, then shows her confirmation (nothing is sent) */
+const form = $('optinForm'), err = $('optin-error'), ok = $('optin-success'), no = $('optin-declined');
+const consent = $('optin-consent'), decline = $('optin-decline'), label = $('optinLabel');
+consent.addEventListener('change', () => { if (consent.checked) decline.checked = false; label.textContent = 'Opt In to Text Messages'; });
+decline.addEventListener('change', () => { if (decline.checked) consent.checked = false; label.textContent = decline.checked ? 'Save My Preference' : 'Opt In to Text Messages'; });
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const phone = $('optin-phone').value.trim();
+  const show = m => { err.textContent = m; err.hidden = false; };
+  if (!phone || phone.replace(/\D/g, '').length < 10) return show('Please enter a valid 10-digit mobile phone number.');
+  if (!consent.checked && !decline.checked) return show('Please check the SMS consent box to opt in.');
+  err.hidden = true; form.hidden = true;
+  const done = decline.checked ? no : ok; done.hidden = false; done.focus();
+  const r = done.querySelector('.sym').getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2);
 });
 }
 </script>
