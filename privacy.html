@@ -20,6 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://bohrzz.github.io/claira-beauty/img/og-card.jpg?v=4">
 <meta name="description" content="How Claira Beauty - Hair Color &amp; Hair Extension Specialist collects, uses, and protects personal information, including SMS and text messaging privacy.">
+<link rel="preload" href="fonts/gwendolyn-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Cormorant Garamond";font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
@@ -117,7 +118,17 @@ header .wrap{height:64px;display:flex;align-items:center;justify-content:space-b
 .banner{position:relative;margin-top:40px;border-radius:16px;border:1px solid var(--hairline);background:#151015}
 @media(min-width:768px){.banner{margin-top:56px}}
 .banner .in{aspect-ratio:16/9;display:grid;place-items:center;border-radius:16px;overflow:hidden}
-.banner .in img{width:54%;height:auto}
+.banner .in{position:relative}
+.banner .in img{position:relative;z-index:1;width:80%;height:auto}
+@media(max-width:639px){.banner .in{aspect-ratio:3/2}}
+@media(min-width:640px){.banner .in img{width:66%}}
+@media(min-width:1024px){.banner .in img{width:60%}}
+/* minimal fine-line embroidery: a small princess scroll with a pearl in each corner */
+.banner .emb{position:absolute;width:clamp(30px,6vw,60px);height:clamp(30px,6vw,60px);color:rgba(207,175,114,.8);pointer-events:none}
+.banner .emb.tl{top:clamp(10px,1.8vw,20px);left:clamp(10px,1.8vw,20px)}
+.banner .emb.tr{top:clamp(10px,1.8vw,20px);right:clamp(10px,1.8vw,20px);transform:scaleX(-1)}
+.banner .emb.bl{bottom:clamp(10px,1.8vw,20px);left:clamp(10px,1.8vw,20px);transform:scaleY(-1)}
+.banner .emb.br{bottom:clamp(10px,1.8vw,20px);right:clamp(10px,1.8vw,20px);transform:scale(-1,-1)}
 .banner::before,.banner::after{content:"";position:absolute;pointer-events:none}
 .banner::before{inset:-7px;border:1px solid rgba(207,175,114,.6);border-radius:22px}
 .banner::after{inset:-12px;border:1px solid rgba(207,175,114,.25);border-radius:27px}
@@ -134,6 +145,7 @@ a.item{color:inherit}
 .item p{margin-top:4px;font-size:14px;line-height:1.625;color:var(--taupe)}
 .item h3{transition:color .2s}.item:hover h3,.item:focus-visible h3{color:var(--bronze-dark)}
 .item .gg{display:inline-flex;align-items:center;gap:6px;transition:color .2s}.item:hover .gg{color:var(--bronze-dark)}.item .gg svg{width:12px;height:12px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .item .gg{flex:none;margin-right:14px;padding-top:6px;font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;color:var(--bronze)}
 .svc-foot{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .svc-foot p{font-size:14px;line-height:20px;color:var(--taupe)}
@@ -178,7 +190,7 @@ a.item{color:inherit}
 .contact-grid{display:grid;grid-template-columns:1fr;gap:40px}
 @media(min-width:1024px){.contact-grid{grid-template-columns:5fr 7fr;gap:48px}}
 .contact .h2{margin-bottom:20px}
-/* her SMS opt-in form, in the bottom section beneath Find Me */
+/* her SMS opt-in form, beneath Find Me and the contact info */
 .optin-row{margin-top:72px}
 @media(min-width:1024px){.optin-row{margin-top:96px}}
 .contact .intro{font-size:14px;line-height:1.625;color:var(--taupe);margin-bottom:32px}
@@ -186,7 +198,7 @@ a.item{color:inherit}
 .card{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;display:grid;gap:24px}
 @media(min-width:640px){.card{padding:32px}}
 .info{display:grid;grid-template-columns:1fr;gap:24px}
-@media(min-width:640px){.info{grid-template-columns:1fr 1fr}}
+@media(min-width:640px){.info{grid-template-columns:1fr 1fr}.info .full{grid-column:1/-1}}
 .info .lb{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
 .info .v{font-size:16px;line-height:24px;font-weight:500;color:var(--espresso);overflow-wrap:anywhere}
 .info .s{font-size:14px;line-height:1.625;color:var(--espresso)}
@@ -231,7 +243,7 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
 <body>
 <header>
   <div class="wrap">
-    <a class="logo" href="index.html#home" aria-label="Claira Beauty, home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira<i class="st a" aria-hidden="true"></i></span><span class="bt"><span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span><i class="st b" aria-hidden="true"></i></span></span></a>
+    <a class="logo" href="index.html#home" aria-label="Claira Beauty home"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="cl">Claira<i class="st a" aria-hidden="true"></i></span> <span class="bt"><span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span><i class="st b" aria-hidden="true"></i></span></span></a>
     <nav class="nav" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#gallery">Muses</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a href="index.html#sms-opt-in">SMS Opt-In</a><a href="privacy.html">Privacy Policy</a></nav>
     <div class="hd-right"><button class="menu-btn spk" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><i class="st" aria-hidden="true"></i></button></div>
   </div>
