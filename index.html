@@ -198,7 +198,7 @@ a.item{color:inherit}
 .card{background:var(--alabaster);border-radius:16px;border:1px solid var(--hairline);padding:24px;display:grid;gap:24px}
 @media(min-width:640px){.card{padding:32px}}
 .info{display:grid;grid-template-columns:1fr;gap:24px}
-@media(min-width:640px){.info{grid-template-columns:1fr 1fr}}
+@media(min-width:640px){.info{grid-template-columns:1fr 1fr}.info .full{grid-column:1/-1}}
 .info .lb{font-size:12px;line-height:16px;letter-spacing:.05em;text-transform:uppercase;font-weight:500;color:var(--bronze);margin-bottom:6px}
 .info .v{font-size:16px;line-height:24px;font-weight:500;color:var(--espresso);overflow-wrap:anywhere}
 .info .s{font-size:14px;line-height:1.625;color:var(--espresso)}
@@ -307,10 +307,11 @@ footer .wrap{display:flex;flex-direction:column;align-items:flex-start;justify-c
     </div>
     <div class="card">
       <div class="info">
+        <div><p class="lb">Business Phone (Call or Text)</p><p class="v">(617) 934-2206</p><p class="links"><a class="spk" href="tel:+16179342206">Call Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a><a class="spk" href="sms:+16179342206">Send Text<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
         <div><p class="lb">Email</p><p class="v">clairabraunbeauty@gmail.com</p><p class="links"><a class="spk" href="mailto:clairabraunbeauty@gmail.com">Email Studio<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
-        <div><p class="lb">Instagram</p><p class="v">@_claiira</p><p class="links"><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Follow on Instagram<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
         <div><p class="lb">Location</p><p class="s">House of Reagan, 456 Broadway, 4th Floor<br>New York, NY 10013</p></div>
         <div><p class="lb">Hours</p><p class="s">Wed &ndash; Fri: 11:00 AM &ndash; 8:00 PM<br>Sat: 9:00 AM &ndash; 6:00 PM</p></div>
+        <div class="full"><p class="lb">Instagram</p><p class="v">@_claiira</p><p class="links"><a class="spk" href="https://instagram.com/_claiira" target="_blank" rel="noopener noreferrer">Follow on Instagram<i class="st l" aria-hidden="true"></i><i class="st r" aria-hidden="true"></i></a></p></div>
       </div>
     </div>
   </div>
